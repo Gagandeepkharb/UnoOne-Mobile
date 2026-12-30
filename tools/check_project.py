@@ -60,11 +60,11 @@ def main():
                  '.github/ISSUE_TEMPLATE/bug.yml', '.github/ISSUE_TEMPLATE/feature.yml',
                  'packages/android-vault-jni/src/lib.rs', 'Cargo.lock']:
         check((ROOT / name).is_file(), f'Missing {name}')
-    for graphic in [ROOT / 'brand/unoone-mobile.svg',
+    for graphic in [ROOT / 'brand/unoone-mobile.svg', ROOT / 'brand/social.svg',
                     APP / 'app/src/main/res/drawable/ic_launcher_foreground.xml',
                     APP / 'app/src/main/res/drawable/ic_launcher_background.xml']:
         ElementTree.parse(graphic)
-    for path in [*ROOT.glob('*.md'), *APP.glob('*.md'), *APP.glob('docs/*.md'),
+    for path in [*ROOT.glob('*.md'), *ROOT.glob('brand/*.md'), *APP.glob('*.md'), *APP.glob('docs/*.md'),
                  APP / 'docs/watch.html', ROOT / '.github/pull_request_template.md']:
         inspect_document(path)
     if (ROOT / '.git').exists():

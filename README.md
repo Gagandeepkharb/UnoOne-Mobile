@@ -9,7 +9,7 @@
 
 [Try the 30-second tour](android-app/UnoOneAgent/docs/media/tour.mp4) · [Build on Linux](android-app/UnoOneAgent/BUILDING.md) · [Report a bug](https://github.com/inbharatai/UnoOne-Mobile/issues/new?template=bug.yml) · [Find a first issue](https://github.com/inbharatai/UnoOne-Mobile/labels/good%20first%20issue)
 
-[![Contributor checks](https://github.com/inbharatai/UnoOne-Mobile/actions/workflows/checks.yml/badge.svg)](https://github.com/inbharatai/UnoOne-Mobile/actions/workflows/checks.yml)
+[Local test report](TESTING.md) · [GitHub Actions](https://github.com/inbharatai/UnoOne-Mobile/actions/workflows/checks.yml) · [Roadmap](ROADMAP.md)
 
 </div>
 
@@ -62,9 +62,9 @@ For an installable development build follow [the full setup](android-app/UnoOneA
 
 | If you enjoy… | A useful first contribution |
 | --- | --- |
-| Android reliability | Reproduce a missed or duplicated reminder with a fictional title and record screen and battery state. |
-| Indian languages | Improve a transcript, voice prompt or example in a language you speak. |
-| Running models locally | Document a clean install or interrupted model download, including the phone’s RAM and free space. |
+| Android reliability | [Test a reminder that crosses midnight](https://github.com/inbharatai/UnoOne-Mobile/issues/3) in the Asia/Kolkata time zone. |
+| Indian languages | [Translate the first tour into Hindi](https://github.com/inbharatai/UnoOne-Mobile/issues/1) or propose another language. |
+| Running models locally | [Explain what to do when a download runs out of space](https://github.com/inbharatai/UnoOne-Mobile/issues/2). |
 
 Read [Contributing](CONTRIBUTING.md) and [the roadmap](ROADMAP.md). You can follow development through **Watch → Custom → Releases**.
 
@@ -72,4 +72,4 @@ Read [Contributing](CONTRIBUTING.md) and [the roadmap](ROADMAP.md). You can foll
 
 You can study the code, build locally, report issues, create a clearly marked development fork and send pull requests. The [community license](LICENSE) reserves redistribution and rebranding of the material it covers. The existing Apache 2.0 and other upstream rights remain in effect. [See exactly which terms apply](NOTICE.md).
 
-Built by [InBharat AI](https://github.com/inbharatai) · [Help](SUPPORT.md) · [Community standards](CODE_OF_CONDUCT.md) · [Beta device checklist](android-app/UnoOneAgent/docs/BETA.md)
+Built by [InBharat AI](https://github.com/inbharatai) · [Help](SUPPORT.md) · [Community standards](CODE_OF_CONDUCT.md) · [Brand assets](brand/README.md) · [Beta device checklist](android-app/UnoOneAgent/docs/BETA.md)

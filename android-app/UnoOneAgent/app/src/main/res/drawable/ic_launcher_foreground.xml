@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- UnoOne Mobile public edition. Launcher uses the idle eye from VoiceLens. -->
+<!-- UnoOne Mobile public edition. Launcher uses the purple eye O from the UnoOne wordmark. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp"
     android:viewportWidth="108" android:viewportHeight="108">
-    <path android:strokeColor="#FFFFFF" android:strokeWidth="4.2" android:fillColor="#00000000"
-        android:pathData="M28,54 a26,27.68 0,1 0,52 0 a26,27.68 0,1 0,-52 0z" />
-    <path android:fillColor="#91F6DE"
-        android:pathData="M40.48,54 a13.52,16.608 0,1 0,27.04 0 a13.52,16.608 0,1 0,-27.04 0z" />
+    <path android:fillColor="#F9FAFF"
+        android:pathData="M33.175,54 a20.825,29.225 0,1 0,41.65 0 a20.825,29.225 0,1 0,-41.65 0z" />
+    <path android:fillColor="#8B5CF6"
+        android:pathData="M40,54.525 a7.525,11.9 0,1 0,15.05 0 a7.525,11.9 0,1 0,-15.05 0z" />
+    <path android:fillColor="#EAE3FF"
+        android:pathData="M44.06,49.975 a1.19,2.065 0,1 0,2.38 0 a1.19,2.065 0,1 0,-2.38 0z" />
 </vector>
