@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Private, non-debug development distribution. User must enable the service in Settings.
+         No isAccessibilityTool exemption is claimed for this general-purpose assistant. -->
+    <application android:label="UnoOne (accessibility; not Play approved)"
+        tools:replace="android:label">
+        <!-- Repeat the exact main-manifest declarations so release-only lint sees the types;
+             manifest merger keeps the same components, permissions and specialUse metadata. -->
+        <service android:name="com.unoone.agent.screenshot.MediaProjectionService"
+            android:exported="false" android:foregroundServiceType="mediaProjection" />
+        <service android:name="com.unoone.agent.accessibilitycontrol.UnoOneAccessibilityService"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:exported="false">
+            <!-- Merge main's unchanged intent filter and service configuration. -->
+            <meta-data android:name="com.unoone.agent.ACCESSIBILITY_RELEASE" android:value="true" />
+        </service>
+    </application>
+</manifest>

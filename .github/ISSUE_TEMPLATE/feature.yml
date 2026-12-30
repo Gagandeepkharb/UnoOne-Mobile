@@ -1,0 +1,27 @@
+name: Suggest an improvement
+description: Propose a specific change with a way to check it.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: What are you trying to do?
+      description: Use fictional examples. Leave out account information.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: How would you know it worked?
+      description: Include a short example and what should happen offline or when access is denied.
+    validations:
+      required: true
+  - type: dropdown
+    id: ownership
+    attributes:
+      label: Would you like to work on this?
+      options:
+        - "Yes"
+        - "I could test a change"
+        - "I am sharing an idea"

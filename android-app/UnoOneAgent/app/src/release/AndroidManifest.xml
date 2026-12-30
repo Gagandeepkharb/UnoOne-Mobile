@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- This conservative release is NOT a claim of Google Play approval. Disability UI remains.
+         No isAccessibilityTool exemption is claimed for this general-purpose assistant. -->
+    <application android:label="UnoOne (restricted; not Play approved)"
+        tools:replace="android:label">
+        <!-- Repeat the exact main-manifest declarations so release-only lint sees the types;
+             manifest merger keeps the same components, permissions and specialUse metadata. -->
+        <service android:name="com.unoone.agent.screenshot.MediaProjectionService"
+            android:exported="false" android:foregroundServiceType="mediaProjection" />
+        <service android:name="com.unoone.agent.accessibilitycontrol.UnoOneAccessibilityService"
+            tools:node="remove" />
+    </application>
+</manifest>

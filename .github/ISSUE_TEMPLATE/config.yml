@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security issue privately
+    url: https://github.com/inbharatai/UnoOne-Mobile/security/advisories/new
+    about: Use this for vulnerabilities including unintended data disclosure.
+  - name: Ask a question
+    url: https://github.com/inbharatai/UnoOne-Mobile/discussions
+    about: Discuss setup, translations, model compatibility or ideas.

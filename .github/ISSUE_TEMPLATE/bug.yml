@@ -1,0 +1,53 @@
+name: Report a bug
+description: Tell us how to reproduce an unexpected result on Android or in a build.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use invented examples. For security or privacy vulnerabilities, [report privately](https://github.com/inbharatai/UnoOne-Mobile/security/advisories/new).
+  - type: input
+    id: version
+    attributes:
+      label: Commit or build number and variant
+      placeholder: Short commit ID and debug, restricted or Accessibility
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Device model and Android version, or build environment
+      description: No serial numbers or account names.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce with invented data
+      placeholder: |
+        1. Open a new chat
+        2. Type “Remind me in two minutes to water the basil”
+        3. Lock the screen
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Actual result and frequency
+      description: Include timing, relevant permissions and battery settings if applicable.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed private information, credentials and raw logs.
+          required: true

@@ -1,0 +1,16 @@
+[package]
+name = "unoone-android-vault-jni"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license-file = "../../LICENSE"
+description = "UnoOne Mobile public Android interface to RustCrypto Argon2"
+
+[lib]
+name = "unoone_android_vault_jni"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+argon2 = { version = "=0.5.3", features = ["zeroize"] }
+jni = "=0.21.1"
+zeroize = "=1.9.0"
